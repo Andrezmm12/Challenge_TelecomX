@@ -44,6 +44,5 @@ Explorar los datos, identificar patrones de evasíon y generar recomendaciones e
 - Bibliotecas instaladas (o usarlas en entorno Colab)
 - Datos en formato `.csv` o cargados desde la API proporcionada por el reto
 
-## 👥 Autora
-Proyecto desarrollado por **Bibiana Trujillo Cedeño**, participante del programa ONE + Alura LATAM, Especialización en Ciencia de Datos.
-
+## 👥 Autor
+**Andrés Muñoz Moncada**|**Data Science Jr.**
